@@ -37,6 +37,8 @@ Choose one of the menu options:
 1. **Execute** - Enter and validate an email address.
 2. **View mails** - Display all valid email addresses saved during the current session.
 3. **Exit** - Close the application.
+ARCHITECTURE
+[![Architecture diagram of benson-oss/validator](https://gitdiagram.com/benson-oss/validator/diagram.png)](https://gitdiagram.com/benson-oss/validator?utm_source=readme&utm_medium=picture)
 
 ## Validation Behavior
 
